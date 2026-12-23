@@ -14,6 +14,25 @@ Live at: [pioneers-in-computer-science.vercel.app](https://pioneers-in-computer-
 
 ---
 
+## Screenshots
+
+### Home & Daily Spotlight
+![Home Page](docs/screenshots/home.png)
+
+### Explore & Filtering
+![Explore Page](docs/screenshots/explore.png)
+
+### Chronological Timeline
+![Timeline Page](docs/screenshots/timeline.png)
+
+### Data Insights & Visualisations
+![Insights Page](docs/screenshots/insights.png)
+
+### Pioneer Biography Detail
+![Pioneer Detail Page](docs/screenshots/pioneer-detail.png)
+
+---
+
 ## Tech Stack
 
 | Layer | Technology |
@@ -49,14 +68,34 @@ Live at: [pioneers-in-computer-science.vercel.app](https://pioneers-in-computer-
 
 ---
 
+## Project Structure
+
+```text
+├── docs/                  # Documentation and screenshots
+├── prisma/                # Prisma schema, migrations, and seed script
+├── public/                # Static assets
+├── scripts/               # Utility and maintenance scripts
+├── src/
+│   ├── app/               # Next.js App Router pages and API routes
+│   ├── components/        # Reusable UI and domain components
+│   ├── lib/               # Shared utilities, Azure Blob helpers, and data
+│   ├── server/            # tRPC routers and server-side logic
+│   └── trpc/              # tRPC client and React Query setup
+├── docker-compose.yml     # Local PostgreSQL container setup
+├── next.config.js         # Next.js configuration
+└── package.json           # Dependencies and npm scripts
+```
+
+---
+
 ## Local Development
 
 **Prerequisites:** Node.js 20+, Docker
 
 ```bash
 # Clone
-git clone https://github.com/ajaymahadeven/Pioneers-in-Computer-Science.git
-cd Pioneers-in-Computer-Science
+git clone https://github.com/aareeray/CS-Pioneers-Hub.git
+cd CS-Pioneers-Hub
 
 # Install dependencies
 npm install
@@ -135,4 +174,4 @@ CC BY-NC 4.0 — free for personal and non-commercial use with attribution. Comm
 
 This project builds on the foundation of my MSc dissertation at the University of St Andrews (CS5099, distinction). It would not have been possible without:
 
- Krishnasamy V.M · M K Mahadeven · Nagheshwari Mahadeven · Prof. Dharini Balasubramaniam · Prof. Ronald Morrison · Prof. Edmund Robertson · Prof. John O'Connor · Manish Mishra · Niharika Kumari · Felix Brown · Kiran Baby · Shivang Sinha · Furkan Tekinay · Cristobal · Gopichand Narra · Yusuf Farag · K M Samyuktha ·
+Krishnasamy V.M · M K Mahadeven · Nagheshwari Mahadeven · Prof. Dharini Balasubramaniam · Prof. Ronald Morrison · Prof. Edmund Robertson · Prof. John O'Connor · Manish Mishra · Niharika Kumari · Felix Brown · Kiran Baby · Shivang Sinha · Furkan Tekinay · Cristobal · Gopichand Narra · Yusuf Farag · K M Samyuktha
